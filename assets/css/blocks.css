@@ -1,0 +1,159 @@
+/* ------------------------------
+   WRSP Blocks - minimal clean UI
+-------------------------------- */
+
+.wrsp-slots-grid{
+  margin: 24px 0;
+}
+
+.wrsp-slots-grid__items{
+  display:grid;
+  grid-template-columns:repeat(3, minmax(0, 1fr));
+  gap:18px;
+}
+
+/* Responsive */
+@media (max-width: 1024px){
+  .wrsp-slots-grid__items{
+    grid-template-columns:repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px){
+  .wrsp-slots-grid__items{
+    grid-template-columns:repeat(1, minmax(0, 1fr));
+  }
+}
+
+.wrsp-slot-card{
+  border:1px solid #e9e9ee;
+  background:#fff;
+  border-radius:14px;
+  padding:14px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.wrsp-slot-card:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.wrsp-slot-card__thumb{
+  display:block;
+  border-radius:12px;
+  overflow:hidden;
+  background:#f3f4f6;
+  border:1px solid #efeff4;
+}
+
+.wrsp-slot-card__thumb img{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+  display:block;
+}
+
+/* Placeholder if no featured image */
+.wrsp-slot-card__thumb--placeholder{
+  height:160px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#6b7280;
+  font-size:12px;
+}
+.wrsp-slot-card__thumb--placeholder::before{
+  content:"No image";
+}
+
+.wrsp-slot-card__title{
+  margin:12px 0 8px;
+  font-size:16px;
+  line-height:1.25;
+}
+
+.wrsp-slot-card__title a{
+  color:#111827;
+  text-decoration:none;
+}
+
+.wrsp-slot-card__title a:hover{
+  text-decoration:underline;
+}
+
+.wrsp-slot-card__rating{
+  margin:0 0 12px;
+  font-size:14px;
+  letter-spacing:1px;
+  color:#111827;
+}
+
+.wrsp-slot-card__more{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:10px 12px;
+  border-radius:10px;
+  border:1px solid #e9e9ee;
+  text-decoration:none;
+  color:#111827;
+  font-weight:600;
+  font-size:14px;
+  background:#fafafa;
+}
+
+.wrsp-slot-card__more:hover{
+  background:#f3f4f6;
+}
+
+.wrsp-slot-card__more::after{
+  content:"→";
+}
+
+/* ------------------------------
+   Slot Detail
+-------------------------------- */
+
+.wrsp-slot-detail{
+  margin: 18px 0;
+  border:1px solid #e9e9ee;
+  background:#fff;
+  border-radius:14px;
+  padding:18px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+
+.wrsp-slot-detail__heading{
+  margin:0 0 12px;
+  font-size:18px;
+  line-height:1.2;
+}
+
+.wrsp-slot-detail__list{
+  margin:0;
+  padding:0;
+  list-style:none;
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0, 1fr));
+  gap:10px 16px;
+}
+
+@media (max-width: 640px){
+  .wrsp-slot-detail__list{
+    grid-template-columns:repeat(1, minmax(0, 1fr));
+  }
+}
+
+.wrsp-slot-detail__list li{
+  border:1px solid #efeff4;
+  background:#fafafa;
+  border-radius:12px;
+  padding:10px 12px;
+}
+
+.wrsp-slot-detail__list strong{
+  display:block;
+  font-size:12px;
+  color:#6b7280;
+  margin-bottom:4px;
+}
